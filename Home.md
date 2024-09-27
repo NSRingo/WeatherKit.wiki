@@ -30,5 +30,5 @@
     * 🆕点击一键安装: [WeatherKit.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.sgmodule " iRingo: 🌤 WeatherKit")
     * `模块`链接: [WeatherKit.sgmodule](https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.sgmodule " iRingo: 🌤 WeatherKit")
   * Stash:
-  * 🆕点击一键安装: [WeatherKit.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.stoverride " iRingo: 🌤 WeatherKit")
+    * 🆕点击一键安装: [WeatherKit.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.stoverride " iRingo: 🌤 WeatherKit")
     * `覆写`链接: [WeatherKit.stoverride](https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.stoverride " iRingo: 🌤 WeatherKit")
