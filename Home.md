@@ -20,7 +20,6 @@
 
 
 # 安装链接
-### 🆕新版
   * Loon:
     * 🆕点击一键安装: [WeatherKit.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.plugin " iRingo: 🌤 WeatherKit") 
     * `插件`链接: [WeatherKit.plugin](https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.plugin " iRingo: 🌤 WeatherKit")
