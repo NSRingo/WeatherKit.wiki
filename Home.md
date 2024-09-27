@@ -44,7 +44,7 @@
     * 🆕点击一键安装: [WeatherKit.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22:%5B%22https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.snippet,tag=%EF%A3%BF%20iRingo:%20%F0%9F%8C%A4%20WeatherKit%22%5D%7D " iRingo: 🌤 WeatherKit")
     * `重写`链接: [WeatherKit.snippet](https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.snippet " iRingo: 🌤 WeatherKit")
   * Surge:
-    * 🆕点击一键安装: [WeatherKit.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.sgmodule " iRingo: 🌤 WeatherKit")
+    * 🆕点击一键安装: [WeatherKit.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.sgmodule " iRingo: 🌤 WeatherKit")
     * `模块`链接: [WeatherKit.sgmodule](https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.sgmodule " iRingo: 🌤 WeatherKit")
   * Stash:
     * 🆕点击一键安装: [WeatherKit.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.stoverride " iRingo: 🌤 WeatherKit")
