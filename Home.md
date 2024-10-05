@@ -1,15 +1,13 @@
-```
-⚠️最低支持
- * iOS 18 beta (22A5282m)
- * iPadOS 18 beta (22A5282m)
- * macOS 15 beta (24A5264n)
- * tvOS 18 beta (22J5290l)
- * visionOS 2 beta (22N5252n)
- * watchOS 11 beta (22R5284o)
-```
-```
-⚠️如果您想在配对的 Watch 上使用，则⌚️也需安装相同的 MitM 证书
-```
+> ⚠️最低支持
+>  * iOS 18 beta (22A5282m)
+>  * iPadOS 18 beta (22A5282m)
+>  * macOS 15 beta (24A5264n)
+>  * tvOS 18 beta (22J5290l)
+>  * visionOS 2 beta (22N5252n)
+>  * watchOS 11 beta (22R5284o)
+
+> ⚠️如果您想在配对的 Watch 上使用，则⌚️也需安装相同的 MitM 证书
+
 # 简介
   * 安装后无需任何额外配置，即可启用下列功能：
     * 解锁全部天气数据类型（默认全解锁）
