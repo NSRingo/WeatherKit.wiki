@@ -8,16 +8,16 @@
 
 > ⚠️如果您想在配对的 Watch 上使用，则⌚️也需安装相同的 MitM 证书
 
-# 简介
+## 简介
   * 安装后无需任何额外配置，即可启用下列功能：
     * 解锁全部天气数据类型（默认全解锁）
     * 替换「空气质量」数据
     * 添加「未来一小时降水强度」信息
 
-# 使用说明
+## 使用说明
 
 
-# 功能列表
+## 功能列表
   * 解锁全部天气数据类型
   * 未来一小时降水强度与降水通知
     * 彩云天气 （默认，可选 Token）
@@ -31,10 +31,10 @@
   * 空气质量标准换算
     * 默认开启，将中国空气质量标准换算为最新美国空气质量标准
 
-# 配置方法
+## 配置方法
 
 
-# 安装链接
+## 安装链接
   * Loon:
     * 🆕点击一键安装: [WeatherKit.plugin](https://www.nsloon.com/openloon/import?plugin=https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.plugin " iRingo: 🌤 WeatherKit") 
     * `插件`链接: [WeatherKit.plugin](../releases/latest/download/WeatherKit.plugin " iRingo: 🌤 WeatherKit")
