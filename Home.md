@@ -33,7 +33,7 @@
 
 ## 配置方法
 
-
+<!--ignore:start-->
 ## 安装链接
   * Loon:
     * 🆕点击一键安装: [WeatherKit.plugin](https://www.nsloon.com/openloon/import?plugin=https://github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.plugin " iRingo: 🌤 WeatherKit") 
@@ -47,3 +47,4 @@
   * Stash:
     * 🆕点击一键安装: [WeatherKit.stoverride](https://link.stash.ws/install-override/github.com/NSRingo/WeatherKit/releases/latest/download/WeatherKit.stoverride " iRingo: 🌤 WeatherKit")
     * `覆写`链接: [WeatherKit.stoverride](../releases/latest/download/WeatherKit.stoverride " iRingo: 🌤 WeatherKit")
+<!--ignore:end-->
