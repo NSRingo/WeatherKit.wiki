@@ -1,3 +1,4 @@
+<!--ignore:start-->
 > ⚠️最低支持
 >  * iOS 18 beta (22A5282m)
 >  * iPadOS 18 beta (22A5282m)
@@ -7,6 +8,7 @@
 >  * watchOS 11 beta (22R5284o)
 
 > ⚠️如果您想在配对的 Watch 上使用，则⌚️也需安装相同的 MitM 证书
+<!--ignore:end-->
 
 ## 简介
   * 安装后无需任何额外配置，即可启用下列功能：
